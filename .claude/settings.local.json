@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(identify /home/runner/workspace/client/public/figmaAssets/consult-team.png)",
+      "Bash(python3 -c \"from PIL import Image; img=Image.open\\('/home/runner/workspace/client/public/figmaAssets/consult-team.png'\\); print\\(img.size\\)\")",
+      "Bash(curl -sL \"https://www.figma.com/api/mcp/asset/83667f94-87d6-4aad-ab27-4d5a241cb242\" -o /tmp/figma-team.png)",
+      "Bash(python3 -c \"from PIL import Image; img=Image.open\\('/tmp/figma-team.png'\\); print\\('Figma asset size:', img.size, img.mode\\)\")"
+    ]
+  }
+}

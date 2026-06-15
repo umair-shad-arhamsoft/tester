@@ -1,0 +1,2 @@
+- [Offshore Employee Figma build](offshore-figma.md) — 1713px frame / 1280px centered content; logo needs brightness-0 invert (white); red varies per node; sections in pages/ composed by Home.tsx.
+- [Stale dev server after merges](stale-dev-server-after-merge.md) — merged shared/schema.ts changes aren't loaded until the workflow restarts; restart before debugging route/validation/email failures that contradict source.

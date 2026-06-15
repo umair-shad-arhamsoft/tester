@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<path id="Vector" d="M36 15H16C14.8954 15 14 15.8954 14 17V45C14 46.1046 14.8954 47 16 47H36C37.1046 47 38 46.1046 38 45V17C38 15.8954 37.1046 15 36 15Z" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+<path id="Vector_2" d="M18 21H34" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+<path id="Vector_3" d="M18 25H34" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+<path id="Vector_4" d="M18 29H30" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+<path id="Vector_5" d="M53 19H43C42.4477 19 42 19.4477 42 20V26C42 26.5523 42.4477 27 43 27H53C53.5523 27 54 26.5523 54 26V20C54 19.4477 53.5523 19 53 19Z" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+<path id="Vector_6" d="M48 31V35" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+<path id="Vector_7" d="M51 35H45C44.4477 35 44 35.4477 44 36V42C44 42.5523 44.4477 43 45 43H51C51.5523 43 52 42.5523 52 42V36C52 35.4477 51.5523 35 51 35Z" stroke="var(--stroke-0, #364153)" stroke-width="1.5"/>
+</g>
+</svg>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:v="urn:schemas-microsoft-com:vml"
+      xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <!--[if mso]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+  </xml>
+  <![endif]-->
+  <title>New job application — Offshore Employee</title>
+  <style type="text/css">
+    body, table, td, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; }
+    img { border:0; outline:none; text-decoration:none; display:block;
+          -ms-interpolation-mode:bicubic; }
+    body { margin:0 !important; padding:0 !important; width:100% !important; }
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    @media only screen and (max-width:600px) {
+      .email-outer  { width:100% !important; border-radius:0 !important; }
+      .header-pad   { padding:32px 20px 28px !important; }
+      .card-wrap    { padding:0 12px !important; }
+      .card-pad     { padding:24px 20px 28px !important; }
+      .footer-pad   { padding:28px 20px 24px !important; }
+      .hero-title   { font-size:18px !important; }
+    }
+  </style>
+</head>
+
+<!--
+  ┌──────────────────────────────────────────────────────────────────┐
+  │  OFFSHORE EMPLOYEE — Admin Join-Us Application Notification      │
+  │  Sent to: internal team when a visitor submits the join form     │
+  │                                                                  │
+  │  Placeholders (filled by the backend before sending):           │
+  │  ──────────────────────────────────────────────────────────────│
+  │  {{JOB_TITLE}}            Applied job title                     │
+  │  {{CURRENT_ROLE}}         Current role / position               │
+  │  {{COMPANY}}              Current company                       │
+  │  {{WORK_PERIOD}}          Employment period (start — end)       │
+  │  {{UNIVERSITY}}           University name                       │
+  │  {{DEGREE}}               Degree obtained                       │
+  │  {{GRADUATION_YEAR}}      Year of graduation                    │
+  │  {{STREET}}               Street address                        │
+  │  {{ZIP_CODE}}             Zip / postal code                     │
+  │  {{CITY}}                 City                                  │
+  │  {{STATE}}                State / province                      │
+  │  {{COUNTRY}}              Country                               │
+  │  {{PHONE}}                Phone number                          │
+  │  {{EMAIL}}                Personal email address                │
+  │  {{EMAIL_URL}}            mailto:{{EMAIL}}                      │
+  │  {{LINKEDIN_URL}}         LinkedIn profile URL                  │
+  │  {{PORTFOLIO}}            Portfolio URL (may be "Not provided") │
+  │  {{ADDITIONAL_NOTES_SECTION}} Full HTML block or empty string   │
+  └──────────────────────────────────────────────────────────────────┘
+-->
+
+<body style="margin:0;padding:0;background-color:#f3f4f6;
+             font-family:'Inter',Arial,Helvetica,sans-serif;">
+
+<!-- Hidden preheader -->
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;
+            font-size:1px;line-height:1px;color:#f3f4f6;">
+  New job application for {{JOB_TITLE}} submitted via the Join Us form.&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;
+</div>
+
+<!-- Outer background -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+       style="background-color:#f3f4f6;min-width:100%;">
+<tr>
+  <td align="center" style="padding:32px 12px 48px;">
+
+  <!-- ═══════════════════════════════════════════════
+       MAIN CONTAINER  580 px  — dark rounded card
+  ════════════════════════════════════════════════ -->
+  <table class="email-outer" role="presentation" width="580" cellpadding="0"
+         cellspacing="0" border="0"
+         style="width:580px;max-width:580px;
+                background-color:#0d1827;
+                background-image:linear-gradient(160deg,#1c2b3e 0%,#0d1827 60%,#05070e 100%);
+                border-radius:20px;overflow:hidden;
+                border:1px solid rgba(255,255,255,0.07);">
+
+    <!-- ══ Red accent bar ══ -->
+    <tr>
+      <td style="height:3px;
+                 background-color:#bc0000;
+                 background-image:linear-gradient(90deg,#bc0000 0%,#d42b2b 55%,#bc0000 100%);
+                 font-size:0;line-height:0;">&nbsp;</td>
+    </tr>
+
+    <!-- ══ HEADER ══ -->
+    <tr>
+      <td class="header-pad" style="padding:40px 44px 36px;text-align:center;">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td align="center" style="padding-bottom:24px;">
+              <a href="{{SITE_URL}}" style="text-decoration:none;display:inline-block;">
+                <img src="https://offshore-employee.vercel.app/figmaAssets/logo-white.png"
+                     alt="Offshore Employee" height="34" loading="lazy"
+                     style="height:34px;width:auto;display:inline-block;border:0;">
+              </a>
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin:0 0 10px;
+                  font-family:'Inter',Arial,sans-serif;
+                  font-size:11px;font-weight:600;
+                  color:#bc0000;letter-spacing:1.4px;text-transform:uppercase;">
+          New Submission
+        </p>
+
+        <h1 class="hero-title"
+            style="margin:0;
+                   font-family:'Inter',Arial,sans-serif;
+                   font-size:20px;font-weight:300;
+                   color:#ffffff;line-height:1.3;letter-spacing:0;">
+          New Job Application
+        </h1>
+
+      </td>
+    </tr>
+
+    <!-- ══ WHITE CARD — form data ══ -->
+    <tr>
+      <td class="card-wrap" style="padding:0 20px 28px;">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+               style="background:#ffffff;border-radius:16px;
+                      box-shadow:0 16px 48px rgba(0,0,0,0.45);">
+          <tr>
+            <td class="card-pad" style="padding:28px 28px 28px;">
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+                     style="border-collapse:collapse;">
+
+                <!-- ── Work Experience ── -->
+                <tr>
+                  <td colspan="2" style="padding:0 0 8px;font-family:'Inter',Arial,sans-serif;
+                                         font-size:11px;font-weight:700;color:#bc0000;
+                                         text-transform:uppercase;letter-spacing:1px;">
+                    Work Experience
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Title</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{JOB_TITLE}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Current Role</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{CURRENT_ROLE}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Company</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{COMPANY}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Period</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{WORK_PERIOD}}</td>
+                </tr>
+
+                <!-- ── Education ── -->
+                <tr>
+                  <td colspan="2" style="padding:20px 0 8px;font-family:'Inter',Arial,sans-serif;
+                                         font-size:11px;font-weight:700;color:#bc0000;
+                                         text-transform:uppercase;letter-spacing:1px;
+                                         border-top:1px solid #f0f1f3;">
+                    Education
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">University</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{UNIVERSITY}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Degree</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{DEGREE}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Graduation Year</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{GRADUATION_YEAR}}</td>
+                </tr>
+
+                <!-- ── Address ── -->
+                <tr>
+                  <td colspan="2" style="padding:20px 0 8px;font-family:'Inter',Arial,sans-serif;
+                                         font-size:11px;font-weight:700;color:#bc0000;
+                                         text-transform:uppercase;letter-spacing:1px;
+                                         border-top:1px solid #f0f1f3;">
+                    Address
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Street</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{STREET}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Zip / Postal</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{ZIP_CODE}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">City</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{CITY}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">State / Province</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{STATE}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Country</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{COUNTRY}}</td>
+                </tr>
+
+                <!-- ── Personal Details ── -->
+                <tr>
+                  <td colspan="2" style="padding:20px 0 8px;font-family:'Inter',Arial,sans-serif;
+                                         font-size:11px;font-weight:700;color:#bc0000;
+                                         text-transform:uppercase;letter-spacing:1px;
+                                         border-top:1px solid #f0f1f3;">
+                    Personal Details
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Phone</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{PHONE}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Email</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">
+                    <a href="{{EMAIL_URL}}" style="color:#bc0000;text-decoration:none;font-weight:500;border-bottom:1px dashed #bc0000;">{{EMAIL}}</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">LinkedIn</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">
+                    <a href="{{LINKEDIN_URL}}" style="color:#bc0000;text-decoration:none;">{{LINKEDIN_URL}}</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Portfolio</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{PORTFOLIO}}</td>
+                </tr>
+
+              </table>
+
+              <!-- Additional notes — injected by backend if present, otherwise empty -->
+              {{ADDITIONAL_NOTES_SECTION}}
+
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+
+    <!-- ══ DARK FOOTER ══ -->
+    <tr>
+      <td class="footer-pad"
+          style="padding:20px 28px 28px;
+                 border-top:1px solid rgba(255,255,255,0.07);">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+               style="margin-bottom:8px;">
+          <tr>
+            <td>
+              <a href="{{SITE_URL}}" style="text-decoration:none;display:inline-block;">
+                <img src="https://offshore-employee.vercel.app/figmaAssets/logo-white.png"
+                     alt="Offshore Employee" height="22" loading="lazy"
+                     style="height:22px;width:auto;display:block;border:0;opacity:0.7;">
+              </a>
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin:0;font-family:'Inter',Arial,sans-serif;
+                  font-size:11px;font-weight:400;
+                  color:rgba(255,255,255,0.88);line-height:1.5;">
+          &copy; 2026 Offshore Employee. All rights reserved.
+        </p>
+
+      </td>
+    </tr>
+
+  </table>
+  <!-- /container -->
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>

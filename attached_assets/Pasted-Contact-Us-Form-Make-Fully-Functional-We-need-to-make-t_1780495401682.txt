@@ -1,0 +1,177 @@
+Contact Us Form – Make Fully Functional
+
+We need to make the Contact Us section fully functional based on the attached UI design.
+
+Requirements
+1. Form Validation
+
+Implement both client-side and server-side validation.
+
+Name
+Required
+Minimum: 2 characters
+Maximum: 100 characters
+Only valid name characters allowed
+Email
+Required
+Must be a valid email format
+Maximum: 255 characters
+Phone
+Optional (or required if business logic demands)
+Validate phone number format
+Allow international formats
+Minimum: 8 digits
+Maximum: 15 digits
+Remove spaces and formatting before validation
+Message
+Required
+Minimum: 10 characters
+Maximum: 2000 characters
+General Validation
+Prevent empty submissions
+Trim whitespace before validation
+Show field-specific validation messages
+Disable submit button while request is in progress
+Prevent duplicate submissions
+2. Backend API
+
+Create a dedicated server-side API endpoint to handle contact form submissions.
+
+Architecture Requirements
+Keep implementation minimal and framework-agnostic
+Create a separate server/service file responsible for email sending
+Structure it so it can be easily migrated to Next.js API routes in the future
+Avoid tightly coupling email logic to frontend code
+
+Suggested structure:
+
+src/
+├── api/
+│   └── contact.ts
+├── services/
+│   └── email.service.ts
+├── templates/
+│   └── contact-email.template.ts
+├── validations/
+│   └── contact.validation.ts
+└── config/
+    └── env.ts
+3. Environment Variables
+
+Do not hardcode email addresses.
+
+Create environment variables:
+
+CONTACT_RECEIVER_EMAIL=admin.offshore@yopmail.com
+
+SMTP_HOST=
+SMTP_PORT=
+SMTP_USER=
+SMTP_PASS=
+SMTP_FROM=
+
+Use:
+
+process.env.CONTACT_RECEIVER_EMAIL
+
+everywhere instead of hardcoded values.
+
+This allows changing recipient emails without code changes.
+
+4. Nodemailer Integration
+
+Use Nodemailer for email delivery.
+
+Create a reusable email service:
+
+sendContactEmail(data: ContactFormData)
+
+Responsibilities:
+
+Configure transporter
+Send email
+Handle failures
+Return proper success/error responses
+5. Email Template
+
+Create a professional HTML email template matching the application's branding.
+
+Email Subject
+New Contact Form Submission
+Email Body
+New inquiry received from the website.
+
+Name:
+{{name}}
+
+Email:
+{{email}}
+
+Phone:
+{{phone}}
+
+Message:
+{{message}}
+
+Submitted At:
+{{submittedAt}}
+Recommended Styling
+Clean professional layout
+Application logo/header area
+Card-based content section
+Responsive HTML email
+Clear labels and values
+Submission timestamp
+
+Example sections:
+
+--------------------------------
+New Contact Request
+--------------------------------
+
+Name: John Doe
+Email: john@example.com
+Phone: +1 555 123 4567
+
+Message:
+I would like to discuss a project.
+
+Submitted:
+2025-01-15 10:30 AM
+--------------------------------
+6. API Response Format
+
+Success:
+
+{
+  "success": true,
+  "message": "Your message has been sent successfully."
+}
+
+Validation Error:
+
+{
+  "success": false,
+  "message": "Validation failed.",
+  "errors": {
+    "email": "Invalid email address"
+  }
+}
+
+Server Error:
+
+{
+  "success": false,
+  "message": "Failed to send message. Please try again later."
+}
+7. Frontend Integration
+
+On form submit:
+
+Validate fields
+Call contact API
+Show loading state
+Disable submit button while sending
+Show success toast/message on success
+Show error toast/message on failure
+Reset form after successful submission

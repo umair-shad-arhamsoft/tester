@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:v="urn:schemas-microsoft-com:vml"
+      xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <!--[if mso]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+  </xml>
+  <![endif]-->
+  <title>New talent request — Offshore Employee</title>
+  <style type="text/css">
+    body, table, td, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; }
+    img { border:0; outline:none; text-decoration:none; display:block;
+          -ms-interpolation-mode:bicubic; }
+    body { margin:0 !important; padding:0 !important; width:100% !important; }
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    @media only screen and (max-width:600px) {
+      .email-outer  { width:100% !important; border-radius:0 !important; }
+      .header-pad   { padding:32px 20px 28px !important; }
+      .card-wrap    { padding:0 12px !important; }
+      .card-pad     { padding:24px 20px 28px !important; }
+      .footer-pad   { padding:28px 20px 24px !important; }
+      .field-row td { display:block !important; width:100% !important;
+                      padding-right:0 !important; padding-bottom:12px !important; }
+      .hero-title   { font-size:18px !important; }
+    }
+  </style>
+</head>
+
+<!--
+  ┌──────────────────────────────────────────────────────────────────┐
+  │  OFFSHORE EMPLOYEE — Admin Hire-Talent Form Notification         │
+  │  Sent to: internal team when a visitor submits the hire form     │
+  │                                                                  │
+  │  Placeholders (filled by the backend before sending):           │
+  │  ──────────────────────────────────────────────────────────────│
+  │  {{NAME}}                 Full name                             │
+  │  {{EMAIL}}                Email address                         │
+  │  {{REPLY_URL}}            mailto:{{EMAIL}}                      │
+  │  {{PHONE}}                Phone number                          │
+  │  {{COMPANY}}              Company name                          │
+  │  {{JOB_ROLE}}             Job role / position                   │
+  │  {{TECH_SKILLS}}          Required tech skills                  │
+  │  {{YEARS_OF_EXPERIENCE}}  Years of experience                   │
+  │  {{AVAILABILITY}}         Availability type                     │
+  │  {{HOURS_PER_WEEK}}       Hours per week                        │
+  │  {{PREFERRED_START_DATE}} Preferred start date                  │
+  │  {{ADDITIONAL_NOTES}}     Additional notes                      │
+  └──────────────────────────────────────────────────────────────────┘
+-->
+
+<body style="margin:0;padding:0;background-color:#f3f4f6;
+             font-family:'Inter',Arial,Helvetica,sans-serif;">
+
+<!-- Hidden preheader -->
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;
+            font-size:1px;line-height:1px;color:#f3f4f6;">
+  {{NAME}} submitted a new talent request via the hire form.&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;
+</div>
+
+<!-- Outer background -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+       style="background-color:#f3f4f6;min-width:100%;">
+<tr>
+  <td align="center" style="padding:32px 12px 48px;">
+
+  <!-- ═══════════════════════════════════════════════
+       MAIN CONTAINER  580 px  — dark rounded card
+  ════════════════════════════════════════════════ -->
+  <table class="email-outer" role="presentation" width="580" cellpadding="0"
+         cellspacing="0" border="0"
+         style="width:580px;max-width:580px;
+                background-color:#0d1827;
+                background-image:linear-gradient(160deg,#1c2b3e 0%,#0d1827 60%,#05070e 100%);
+                border-radius:20px;overflow:hidden;
+                border:1px solid rgba(255,255,255,0.07);">
+
+    <!-- ══ Red accent bar ══ -->
+    <tr>
+      <td style="height:3px;
+                 background-color:#bc0000;
+                 background-image:linear-gradient(90deg,#bc0000 0%,#d42b2b 55%,#bc0000 100%);
+                 font-size:0;line-height:0;">&nbsp;</td>
+    </tr>
+
+    <!-- ══ HEADER ══ -->
+    <tr>
+      <td class="header-pad" style="padding:40px 44px 36px;text-align:center;">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td align="center" style="padding-bottom:24px;">
+              <a href="{{SITE_URL}}" style="text-decoration:none;display:inline-block;">
+                <img src="https://offshore-employee.vercel.app/figmaAssets/logo-white.png"
+                     alt="Offshore Employee" height="34" loading="lazy"
+                     style="height:34px;width:auto;display:inline-block;border:0;">
+              </a>
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin:0 0 10px;
+                  font-family:'Inter',Arial,sans-serif;
+                  font-size:11px;font-weight:600;
+                  color:#bc0000;letter-spacing:1.4px;text-transform:uppercase;">
+          New Submission
+        </p>
+
+        <h1 class="hero-title"
+            style="margin:0;
+                   font-family:'Inter',Arial,sans-serif;
+                   font-size:20px;font-weight:300;
+                   color:#ffffff;line-height:1.3;letter-spacing:0;">
+          New Talent Request
+        </h1>
+
+      </td>
+    </tr>
+
+    <!-- ══ WHITE CARD — form data ══ -->
+    <tr>
+      <td class="card-wrap" style="padding:0 20px 28px;">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+               style="background:#ffffff;border-radius:16px;
+                      box-shadow:0 16px 48px rgba(0,0,0,0.45);">
+          <tr>
+            <td class="card-pad" style="padding:28px 28px 28px;">
+
+              <!-- Section label -->
+              <p style="margin:0 0 18px;
+                        font-family:'Inter',Arial,sans-serif;
+                        font-size:11px;font-weight:600;
+                        color:#9ca3af;letter-spacing:1px;text-transform:uppercase;">
+                Request details
+              </p>
+
+              <!-- Data rows -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+                     style="border-collapse:collapse;">
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Name</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{NAME}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Email</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">
+                    <a href="{{REPLY_URL}}" style="color:#bc0000;text-decoration:none;font-weight:500;border-bottom:1px dashed #bc0000;">{{EMAIL}}</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Phone</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{PHONE}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Company</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{COMPANY}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Job role</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{JOB_ROLE}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Tech skills</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{TECH_SKILLS}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Years of experience</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{YEARS_OF_EXPERIENCE}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Availability</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{AVAILABILITY}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Hours per week</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{HOURS_PER_WEEK}}</td>
+                </tr>
+
+                <tr>
+                  <td style="padding:8px 0;font-size:13px;font-weight:600;color:#6a7282;width:160px;vertical-align:top;">Preferred start date</td>
+                  <td style="padding:8px 0;font-size:15px;color:#0a0a0a;">{{PREFERRED_START_DATE}}</td>
+                </tr>
+
+              </table>
+
+              <!-- Additional notes -->
+              <div style="margin-top:24px;padding-top:24px;border-top:1px solid #f0f1f3;">
+                <p style="margin:0 0 10px;
+                          font-family:'Inter',Arial,sans-serif;
+                          font-size:11px;font-weight:600;
+                          color:#9ca3af;letter-spacing:1px;text-transform:uppercase;">
+                  Additional notes
+                </p>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;
+                            border-left:3px solid #bc0000;
+                            border-radius:12px;padding:14px 14px 14px 18px;">
+                  <p style="margin:0;font-family:'Inter',Arial,sans-serif;
+                            font-size:14px;font-weight:400;
+                            color:#364153;line-height:1.8;white-space:pre-wrap;">{{ADDITIONAL_NOTES}}</p>
+                </div>
+              </div>
+
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+
+    <!-- ══ DARK FOOTER ══ -->
+    <tr>
+      <td class="footer-pad"
+          style="padding:20px 28px 28px;
+                 border-top:1px solid rgba(255,255,255,0.07);">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+               style="margin-bottom:8px;">
+          <tr>
+            <td>
+              <a href="{{SITE_URL}}" style="text-decoration:none;display:inline-block;">
+                <img src="https://offshore-employee.vercel.app/figmaAssets/logo-white.png"
+                     alt="Offshore Employee" height="22" loading="lazy"
+                     style="height:22px;width:auto;display:block;border:0;opacity:0.7;">
+              </a>
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin:0;font-family:'Inter',Arial,sans-serif;
+                  font-size:11px;font-weight:400;
+                  color:rgba(255,255,255,0.88);line-height:1.5;">
+          &copy; 2026 Offshore Employee. All rights reserved.
+        </p>
+
+      </td>
+    </tr>
+
+  </table>
+  <!-- /container -->
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>
